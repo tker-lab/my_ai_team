@@ -9,12 +9,13 @@
 - **CEOとのやり取りの基本窓口はClaude Codeとする(2026-09-01に方針決定)。** Copilotは基本窓口としては使わない
 - **使用制限に当たった時の代替窓口としてCodexを併用する(2026-09-03に方針決定)。** 5部署とも移植済み。機密2部署(顧問・ライフサポート)も対象に含めるとCEOが判断。前提として学習利用の設定を3箇所オフ済み → 詳細は [knowledge_research.md](knowledge_research.md)
 
-## 現在のフォーカス(2026-09-02時点)
-- **メイン**:動画部(1本目を完成させる段階)
+## 現在のフォーカス(2026-12-12更新)
+- **2026-12-12 CEOより:** 会社の研修(約半年、ほぼ毎週)が12月第1週に終了。まず緊急度の高い株(資産)を見直し、次に動画部を再開する。動画は内容を忘れているので一から思い出すところから
+- **メイン**:動画部(1本目を完成させる段階。再開待ち)
 - **一時停止**:顧問(海外畜産統計の自動取得基盤づくり。9ソース実装済み)。**新しいソース(サイト)から取得する必要が出た時に再開する**(2026-09-01にCEO判断) → 詳細は [advisory_usda_project.md](advisory_usda_project.md)
 - **サブ・ぼちぼち相談**:ライフサポート部(都度カジュアルに相談に乗る程度)
 - **完了**:MacBookへの環境移行(2026-09-01完了)。手順書は [mac_migration.md](mac_migration.md)
-- **稼働中**:アプリ開発部(2026-09-02にYouTubeネタ帳のNotion構築が完了) → 詳細は [app_team_notion_idea_db.md](app_team_notion_idea_db.md)
+- **停止(損切り)**:アプリ開発部。2026-12-12にCEOが判断:今のアプリ市場では新しいアプリを入れる人が少ないため、新規アプリ開発はやめる。(以前の記録:2026-09-02にYouTubeネタ帳のNotion構築が完了) → 詳細は [app_team_notion_idea_db.md](app_team_notion_idea_db.md)
 - **審査待ち**:PhotoTimer(メモリータイマー)。Appleの指摘（写真アクセス前のボタン文言・IAPプロモーション画像）に対応し、Build 3をApp Store Connectへアップロード。IAPの任意プロモーション画像を削除したうえで、IAP本体とBuild 3を**2026-09-23 10:38に再提出済み**。現在はApp Reviewの審査待ち → 詳細は [app_team_photo_timer.md](app_team_photo_timer.md)
 - **公開完了**:Country Cards Collection(旧称:国カードバトル仮称)。2026-09-18にApp Reviewへ提出後、2026-09-19「Guideline 2.1 - Information Needed」の差し戻し(追加情報要求)を受け、アプリ概要・操作方法・外部サービス一覧・地域差・規制業種該当なしの回答文(英語)+実機画面録画を添付してApp-teamが同日19:10に再提出。2026-09-21 10:35にAppleが審査継続の返信、その後**「審査ステータス:承認済み」→自動リリース設定により正式公開**。2026-09-26にApp Store公開ページ(apps.apple.com)で配信中であることを確認済み(無料・13歳以上・8.1MB)。詳細は[app_team_country_cards.md](app_team_country_cards.md)・[app_team_country_cards_store_listing.md](app_team_country_cards_store_listing.md)。次のアクションは特になし(反響を見て今後の運用を検討)
 - **一時停止**:広報部(発信するアウトプットが揃ってから本格稼働)
@@ -22,8 +23,8 @@
 - **将来構想・仕様待ち**:運営状態ダッシュボード(ルール・部署定義・メモリをPC/スマホから確認できるアプリかサイト) → 経緯は [ai_team_operation_design.md](ai_team_operation_design.md) の9章
 
 ## 次にやること候補
-- アプリ開発部:**PhotoTimerの公開作業はCodex側で進行中(上記参照)。この窓口では動かさない。** 公開が終わった段階で、次のアプリに移るかどうかをCEOに確認する
-- 動画部:**CEOが子育て・研修で多忙のため、再開はCEOの手が空いてから(2026-09-15)。** v5の実物確認は完了(13分・字幕の全編チェック等が残り)。字幕の自動化の仕組み(案1)は2026-09-16に構築・試運転済み(手順書は youtube_team_subtitle_workflow.md)。再開時は1本目の仕上げから。未決:カット候補の自動リストアップは案のみ。詳細は [youtube_team_video1.md](youtube_team_video1.md)・[youtube_team.md](youtube_team.md)
+- アプリ開発部:停止(2026-12-12 CEOが損切りを判断)。PhotoTimerの審査の結果は未記録
+- 動画部:**研修が終わったので、株の見直しの次に再開する(2026-12-12)。CEOは内容を忘れているので、再開時はまず経緯の思い出し資料から。** v5の実物確認は完了(13分・字幕の全編チェック等が残り)。字幕の自動化の仕組み(案1)は2026-09-16に構築・試運転済み(手順書は youtube_team_subtitle_workflow.md)。再開時は1本目の仕上げから。未決:カット候補の自動リストアップは案のみ。詳細は [youtube_team_video1.md](youtube_team_video1.md)・[youtube_team.md](youtube_team.md)
 - 顧問:(停止中。再開時は)UN Comtradeの2014年以降の再取得、MLA再取得の完了確認。Macにデータ本体が無いためフル再取得4.5〜5時間が必要
 
 ## 運営基盤の整備状況(2026-08-22時点)

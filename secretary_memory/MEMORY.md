@@ -11,3 +11,7 @@
 - [Artifactは要望時のみ更新](artifact-update-on-request-only.md) — 図解付き資料は都度再発行せず、まとまった区切りか要望があった時に更新する
 - [Codexとの並行運用に注意](codex-parallel-work-awareness.md) — 見覚えのない成果物はCodex由来の可能性。CEOはCodexに頼む時に範囲を一言伝える運用にした
 - [アイデアは3つで提示](ceo-wants-three-options.md) — CEOが案を求めた時は常に3択に揃える
+- [CEOの投資スタイル](ceo-investment-style.md) — 株の判断基準・方針(内容はローカル限定・Git非同期)
+- [余力18万の買い付け3案(2026-12)](ceo-stock-buy-plan-2026-12.md) — CEOが「さっきの3案」と言ったら再提示(内容はローカル限定・Git非同期)
+- [株の監視リスト](ceo-stock-watchlist.md) — 「監視リストの谷チェック」はこれを使う(内容はローカル限定・Git非同期)
+- [株監視リストのページ](ceo-stock-artifact.md) — 株の追加調査をしたらライフサポート部経由で更新(内容はローカル限定・Git非同期)
